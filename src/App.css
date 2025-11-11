@@ -1,0 +1,11 @@
+.app {
+  width: 100%;
+}
+
+.app h1 {
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 28px;
+  font-weight: 600;
+}
+
